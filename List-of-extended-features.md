@@ -6,5 +6,5 @@
 * Highlight selected spots with allowing keys control.
 * Increase the main menu font size: Change the size of main menu so that helps the players to see and click easily.
 ### Game Controller
-- An extended features from incoming input events in HandleuserInput() class by adding more cases like Background 1,2 and 3
+- An extended features from incoming input events in HandleuserInput() or DrawScreen() class by adding more cases like Background 1,2 and 3
 ![image](https://user-images.githubusercontent.com/42259065/46779807-28850f80-cd65-11e8-83d8-c0e6eff63220.png?raw=true)
