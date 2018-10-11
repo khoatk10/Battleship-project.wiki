@@ -35,6 +35,10 @@ Fix bugs
 ### 6. Game controller: is responsible for controlling the game and manage user inputs and display the game state 
 - we have found some bugs about StartGame() class to create a new game and how the player or Ai grids change over the game
 ![image](https://user-images.githubusercontent.com/42259065/46779881-90d3f100-cd65-11e8-9539-ef3b161e7ed5.png?raw=true)
+### HandleHighScoreInput() Class it can handle the user input during the top score screen 
+-  we found a bug from Keycode for EscapeKey and ReturnKey
+![image](https://user-images.githubusercontent.com/42259065/46805060-ecc36780-cdaf-11e8-8677-7ea2ac5cb963.png?raw=true)
+
 
   
 
