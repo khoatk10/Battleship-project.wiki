@@ -7,7 +7,9 @@ Fixed
 
 ![untitled](https://user-images.githubusercontent.com/42259144/46715512-08dde080-ccac-11e8-872e-7da8707ce6a2.png?raw=true)
 
-### 2. There is no results table when the game ends:The results table summarises all the number of shots each player made during the game, percentages of hit and missed shots of each player. Number of shunk ships and the kinds of those ships.
+### 2. HandleDeploymentInput() handles user input for the Deployment phase of the game like selecting the ships and deploying ships
+- There is a bug to input the Keycode value. For example, we want to press Esc if we want to go back to Main menu. So, we have changed the Keycode for the converted code that can make it works
+
 
 
 ### 3. Game resources errors that have some bugs from the code conversion. For example, we found DrawTextlines and Drawbitmap contain the missing parameters or incorrect name
