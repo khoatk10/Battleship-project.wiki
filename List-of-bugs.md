@@ -8,9 +8,8 @@ Fixed
 ![untitled](https://user-images.githubusercontent.com/42259144/46715512-08dde080-ccac-11e8-872e-7da8707ce6a2.png?raw=true)
 
 ### 2. HandleDeploymentInput() handles user input for the Deployment phase of the game like selecting the ships and deploying ships
-- There is a bug to input the Keycode value. For example, we want to press Esc if we want to go back to Main menu. So, we have changed the Keycode for the converted code that can make it works
-
-
+- There is a bug to input the Keycode value. For example, we want to press Esc if we want to go back to Main menu. So, we have changed the Keycode like vk_ESCAPE into EscapeKey or Vk_Up into Upkey
+![image](https://user-images.githubusercontent.com/42259065/46780135-d6dd8480-cd66-11e8-9933-4176b8a61227.png?raw=true)
 
 ### 3. Game resources errors that have some bugs from the code conversion. For example, we found DrawTextlines and Drawbitmap contain the missing parameters or incorrect name
 Found bugs
