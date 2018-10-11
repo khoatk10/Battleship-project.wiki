@@ -1,0 +1,37 @@
+## 1. Error in placing boats on the grid: The selected boat doesn't appear at the chosen spots as the player's mouse pointing at on the grid, it jumps randomly on the grid.
+
+Found the bug
+
+![untitled](https://user-images.githubusercontent.com/42259144/46715863-7a6a5e80-ccad-11e8-870d-aa616e24d4fc.png?raw=true)
+Fixed
+
+![untitled](https://user-images.githubusercontent.com/42259144/46715512-08dde080-ccac-11e8-872e-7da8707ce6a2.png?raw=true)
+
+### 2. There is no results table when the game ends:The results table summarises all the number of shots each player made during the game, percentages of hit and missed shots of each player. Number of shunk ships and the kinds of those ships.
+
+
+### 3. Game resources errors that have some bugs from the code conversion. For example, we found DrawTextlines and Drawbitmap contain the missing parameters or incorrect name
+Found bugs
+DrawTextLines
+![drawtextlines](https://user-images.githubusercontent.com/42259065/46581768-cdfc6280-ca89-11e8-8e46-d316e2c68ee1.PNG?raw=true)
+DrawBitmap
+![loadbitmap](https://user-images.githubusercontent.com/42259065/46581788-fe440100-ca89-11e8-8868-65e769aa6dc9.PNG?raw=true)
+
+Fix bugs
+![drawtextlinesfixed](https://user-images.githubusercontent.com/42259065/46581796-1ca9fc80-ca8a-11e8-96a6-e85274d32687.PNG?raw=true)
+
+![loadbitmapf](https://user-images.githubusercontent.com/42259065/46581799-27649180-ca8a-11e8-9af9-fae09252f2ff.PNG?raw=true)
+
+### 4. EndingGameController contains one error about DrawTextLines and we have fixed it 
+![drawtextlinesfixed](https://user-images.githubusercontent.com/42259065/46581905-8b3b8a00-ca8b-11e8-9b54-1db494a8e637.PNG?raw=true)
+
+![drawtextlines](https://user-images.githubusercontent.com/42259065/46581906-8b3b8a00-ca8b-11e8-9ef9-614ac1166b08.PNG?raw=true)
+
+### 5. MenuController has one error about DrawTextLines and we have fixed the same way by changing the parameters
+
+![drawtextlines](https://user-images.githubusercontent.com/42259065/46581947-f6855c00-ca8b-11e8-94ee-0fb4b05b2fe3.PNG?raw=true)
+
+![drawtextlines1](https://user-images.githubusercontent.com/42259065/46581948-f71df280-ca8b-11e8-86c9-f899df4a8d11.PNG?raw=true)
+
+  
+
