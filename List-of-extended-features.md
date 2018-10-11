@@ -10,3 +10,5 @@
 ### Game Controller
 - An extended features from incoming input events in HandleuserInput() or DrawScreen() class by adding more cases like Background 1,2 and 3
 ![image](https://user-images.githubusercontent.com/42259065/46779807-28850f80-cd65-11e8-83d8-c0e6eff63220.png?raw=true)
+### Add one reset() class in Ship.cs file
+![image](https://user-images.githubusercontent.com/42259065/46812278-200df280-cdc0-11e8-98da-4516f18f8206.png?raw=true)
