@@ -1,7 +1,9 @@
 ### Ending game result has been added to the ending display by adding the HighScore display when we clicked left mouse
 
 ![extended](https://user-images.githubusercontent.com/42259065/46582003-9511bd00-ca8c-11e8-808c-474c542bd10d.PNG?raw=true)
-
+### Save the high result after the game finishes in HighScoreController class by adding SaveScore() function
+![image](https://user-images.githubusercontent.com/42259065/46791413-d48e2100-cd8c-11e8-93b0-0bf0addd8c08.png?raw=true)
+ 
 ### Change the text fonts in Main Menu.
 ![image](https://user-images.githubusercontent.com/42259065/46780833-4d2fb600-cd6a-11e8-8694-d42aa9e950f3.png?raw=true)
 
