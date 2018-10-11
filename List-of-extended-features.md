@@ -2,7 +2,7 @@
 
 ![extended](https://user-images.githubusercontent.com/42259065/46582003-9511bd00-ca8c-11e8-808c-474c542bd10d.PNG?raw=true)
 
-* Change the text fonts in Main Menu.
+### Change the text fonts in Main Menu.
 ![image](https://user-images.githubusercontent.com/42259065/46780833-4d2fb600-cd6a-11e8-8694-d42aa9e950f3.png?raw=true)
 
 ### Game Controller
