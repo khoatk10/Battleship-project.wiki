@@ -1,11 +1,10 @@
 ## 1. Error in placing boats on the grid: The selected boat doesn't appear at the chosen spots as the player's mouse pointing at on the grid, it jumps randomly on the grid.
 
-Found the bug
+- Found the bug in DoDeployClick() and fixed it by changing row value
+![image](https://user-images.githubusercontent.com/42259065/46780281-8b77a600-cd67-11e8-9f39-ae6f56c7e43e.png?raw=true)
+- Found the bug in DrawDeployment() and fixed it by uncommenting DrawRactangle and Drawtext and change the parameters
+![image](https://user-images.githubusercontent.com/42259065/46780376-1eb0db80-cd68-11e8-89fe-28fb5cdc1bab.png?raw=true)
 
-![untitled](https://user-images.githubusercontent.com/42259144/46715863-7a6a5e80-ccad-11e8-870d-aa616e24d4fc.png?raw=true)
-Fixed
-
-![untitled](https://user-images.githubusercontent.com/42259144/46715512-08dde080-ccac-11e8-872e-7da8707ce6a2.png?raw=true)
 
 ### 2. HandleDeploymentInput() handles user input for the Deployment phase of the game like selecting the ships and deploying ships
 - There is a bug to input the Keycode value. For example, we want to press Esc if we want to go back to Main menu. So, we have changed the Keycode like vk_ESCAPE into EscapeKey or Vk_Up into Upkey
