@@ -35,6 +35,14 @@ fixed bugs
 
 ![drawtextlines1](https://user-images.githubusercontent.com/42259065/46581948-f71df280-ca8b-11e8-86c9-f899df4a8d11.PNG?raw=true)
 
+![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46812583-bc37f980-cdc0-11e8-8b3a-3ee67d343f8a.png? raw=true)
+
+
+![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46812604-cb1eac00-cdc0-11e8-955c-3385790d73a5.png? raw=true)
+
+![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46812635-d8d43180-cdc0-11e8-854a-8d4aa12f37f5.png? raw=true)
+
+![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46812657-e4bff380-cdc0-11e8-80c6-5439b76e5645.png? raw=true)
 
 ### 6. Game controller: is responsible for controlling the game and manage user inputs and display the game state 
 - we have found some bugs about StartGame() class to create a new game and how the player or Ai grids change over the game
