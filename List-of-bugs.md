@@ -56,9 +56,10 @@ fixed bugs
 -  we found a bug from Keycode for EscapeKey and ReturnKey
 ![image](https://user-images.githubusercontent.com/42259065/46805060-ecc36780-cdaf-11e8-8677-7ea2ac5cb963.png?raw=true)
 
-### 8. In gamestate.cs, there are a numbers of library missed which leads to the game is unable to find and read the right resouces. 
-  
+### 8. Discovery Controller: we have extended features, such as: changes background to menu controller, reset characters and player.
+![image](https://user-images.githubusercontent.com/42259058/46844695-eb338700-ce23-11e8-9fe3-da0c64b068f2.png?raw=true)
 
-![image](https://user-images.githubusercontent.com/42259065/46844531-3f8a3700-ce23-11e8-82b1-7c18a0aa73eb.png?raw=true)
+![image](https://user-images.githubusercontent.com/42259058/46844852-6dbc4680-ce24-11e8-8d93-7d478b3221b0.png)?raw=true)
+
 
 
