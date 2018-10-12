@@ -35,10 +35,15 @@ fixed bugs
 
 ![drawtextlines1](https://user-images.githubusercontent.com/42259065/46581948-f71df280-ca8b-11e8-86c9-f899df4a8d11.PNG?raw=true)
 
+*error initialise a new ractangular at the mouse new loction to navigate the location of the boat to appear at the rigfht area.
+
 ![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46812583-bc37f980-cdc0-11e8-8b3a-3ee67d343f8a.png?raw=true)
 
+*mistakes in putting brackets in mathemathtics rules causes wrong results.
 
 ![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46843201-647bab80-ce1d-11e8-9a70-e56fc45f6f31.png?raw=true)
+
+
 
 ![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46812604-cb1eac00-cdc0-11e8-955c-3385790d73a5.png?raw=true)
 
