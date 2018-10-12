@@ -57,6 +57,6 @@ fixed bugs
 ![image](https://user-images.githubusercontent.com/42259065/46805060-ecc36780-cdaf-11e8-8677-7ea2ac5cb963.png?raw=true)
 
 s
-  ![image](https://user-images.githubusercontent.com/42259065/46844531-3f8a3700-ce23-11e8-82b1-7c18a0aa73eb.png)
+  ![image](https://user-images.githubusercontent.com/42259065/46844531-3f8a3700-ce23-11e8-82b1-7c18a0aa73eb.png?raw=true)
 
 
