@@ -12,3 +12,8 @@
 ![image](https://user-images.githubusercontent.com/42259065/46779807-28850f80-cd65-11e8-83d8-c0e6eff63220.png?raw=true)
 ### Add one reset() class in Ship.cs file
 ![image](https://user-images.githubusercontent.com/42259065/46812278-200df280-cdc0-11e8-98da-4516f18f8206.png?raw=true)
+
+
+### Menu control with options of how hard the the palyers want to play
+
+![15902745_778562192292472_2130639301_o 2](https://user-images.githubusercontent.com/42259144/46812657-e4bff380-cdc0-11e8-80c6-5439b76e5645.png?raw=true)
