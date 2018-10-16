@@ -12,3 +12,5 @@
 ### Game Controller
 * Controls various objects within the game
 * This is the main core functionality of the game, the "main menu"
+### menucontroller
+*controls the main menu
